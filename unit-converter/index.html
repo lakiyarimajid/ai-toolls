@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Unit Converter for US, UK, Canada – Length, Weight, Temperature</title>
+  <meta name="description" content="Free online unit converter for US, UK, and Canada. Convert miles to km, pounds to kg, °F to °C, and more. Essential for students, travelers, and professionals.">
+  <link rel="canonical" href="https://ai-toolls.netlify.app/unit-converter/">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ai-toolls.netlify.app/" },
+      { "@type": "ListItem", "position": 2, "name": "Unit Converter", "item": "https://ai-toolls.netlify.app/unit-converter/" }
+    ]
+  }
+  </script>
+
+  <script>
+    (function(s){s.dataset.zone='11274693',s.src='https://al5sm.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')));
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    /* ===== SAME STYLES AS BEFORE ===== */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root { --primary: #2563eb; --primary-dark: #1d4ed8; --primary-light: #dbeafe; --bg: #f8fafc; --card-bg: #ffffff; --text: #0f172a; --text-light: #64748b; --border: #e2e8f0; --radius: 20px; --radius-sm: 12px; --transition: 0.3s ease; }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); padding: 20px 16px; display: flex; justify-content: center; }
+    .container { max-width: 700px; width: 100%; }
+    .back-link { display: inline-block; margin-bottom: 16px; color: var(--primary); text-decoration: none; font-weight: 500; }
+    .back-link:hover { text-decoration: underline; }
+    .tool-header { text-align: center; padding: 20px 0 16px; }
+    .tool-header h1 { font-size: 2rem; font-weight: 800; }
+    .tool-header p { color: var(--text-light); }
+    .converter-box { background: var(--card-bg); border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow); border: 1px solid var(--border); margin: 16px 0; }
+    .converter-box h3 { font-size: 1.1rem; margin-bottom: 12px; color: var(--primary); }
+    .converter-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+    .converter-row input, .converter-row select { padding: 10px 14px; border: 2px solid var(--border); border-radius: var(--radius-sm); font-size: 0.95rem; flex: 1; min-width: 100px; }
+    .converter-row input:focus, .converter-row select:focus { border-color: var(--primary); outline: none; }
+    .converter-row .equals { display: flex; align-items: center; font-weight: 700; color: var(--text-light); padding: 0 4px; }
+    .ad-banner { background: #f1f5f9; border: 1px dashed #cbd5e1; border-radius: var(--radius-sm); padding: 14px 20px; text-align: center; font-size: 0.8rem; color: var(--text-light); margin: 20px 0; min-height: 50px; display: flex; align-items: center; justify-content: center; }
+    .faq-section { margin: 30px 0; }
+    .faq-section h3 { font-size: 1.2rem; margin-bottom: 12px; }
+    .faq-item { margin-bottom: 12px; }
+    .faq-item h4 { font-size: 0.95rem; font-weight: 600; }
+    .faq-item p { color: var(--text-light); font-size: 0.9rem; margin-top: 2px; }
+    .other-tools { background: #f1f5f9; border-radius: var(--radius); padding: 20px; margin-top: 24px; }
+    .other-tools h3 { margin-bottom: 10px; font-size: 1rem; }
+    .other-tools a { display: inline-block; margin: 4px 8px 4px 0; color: var(--primary); text-decoration: none; font-weight: 500; }
+    .other-tools a:hover { text-decoration: underline; }
+    .footer { margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--border); text-align: center; font-size: 0.8rem; color: var(--text-light); }
+    .footer a { color: var(--primary); text-decoration: none; margin: 0 6px; }
+    @media (max-width: 480px) { .tool-header h1 { font-size: 1.4rem; } .converter-row { flex-direction: column; } .converter-row .equals { display: none; } }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <a href="/" class="back-link">← Back to Home</a>
+
+  <div class="tool-header">
+    <h1>📏 Unit Converter</h1>
+    <p>Convert Length (miles, feet), Weight (pounds, kg), Temperature (°F, °C)</p>
+  </div>
+
+  <div class="ad-banner">📢 Monetag Ad — Top</div>
+
+  <!-- Length Converter (Imperial First) -->
+  <div class="converter-box">
+    <h3>📐 Length Converter</h3>
+    <div class="converter-row">
+      <input id="lengthInput" type="number" value="1" step="any" />
+      <select id="lengthFrom">
+        <option value="mi" selected>Miles (mi)</option>
+        <option value="ft">Feet (ft)</option>
+        <option value="in">Inches (in)</option>
+        <option value="yd">Yards (yd)</option>
+        <option value="m">Meters (m)</option>
+        <option value="km">Kilometers (km)</option>
+      </select>
+      <span class="equals">=</span>
+      <input id="lengthOutput" type="text" readonly />
+      <select id="lengthTo">
+        <option value="m" selected>Meters (m)</option>
+        <option value="km">Kilometers (km)</option>
+        <option value="mi">Miles (mi)</option>
+        <option value="ft">Feet (ft)</option>
+        <option value="in">Inches (in)</option>
+        <option value="yd">Yards (yd)</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Weight Converter (Pounds First) -->
+  <div class="converter-box">
+    <h3>⚖️ Weight Converter</h3>
+    <div class="converter-row">
+      <input id="weightInput" type="number" value="1" step="any" />
+      <select id="weightFrom">
+        <option value="lb" selected>Pounds (lb)</option>
+        <option value="oz">Ounces (oz)</option>
+        <option value="kg">Kilograms (kg)</option>
+        <option value="g">Grams (g)</option>
+      </select>
+      <span class="equals">=</span>
+      <input id="weightOutput" type="text" readonly />
+      <select id="weightTo">
+        <option value="kg" selected>Kilograms (kg)</option>
+        <option value="g">Grams (g)</option>
+        <option value="lb">Pounds (lb)</option>
+        <option value="oz">Ounces (oz)</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Temperature Converter (°F First) -->
+  <div class="converter-box">
+    <h3>🌡️ Temperature Converter</h3>
+    <div class="converter-row">
+      <input id="tempInput" type="number" value="72" step="any" />
+      <select id="tempFrom">
+        <option value="f" selected>°F (Fahrenheit)</option>
+        <option value="c">°C (Celsius)</option>
+        <option value="k">K (Kelvin)</option>
+      </select>
+      <span class="equals">=</span>
+      <input id="tempOutput" type="text" readonly />
+      <select id="tempTo">
+        <option value="c" selected>°C (Celsius)</option>
+        <option value="f">°F (Fahrenheit)</option>
+        <option value="k">K (Kelvin)</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="ad-banner">📢 Monetag Ad — Middle</div>
+
+  <!-- FAQ -->
+  <div class="faq-section">
+    <h3>❓ Frequently Asked Questions</h3>
+    <div class="faq-item"><h4>What units can I convert?</h4><p>Length (miles, km, feet, meters), Weight (pounds, kg, oz), Temperature (°F, °C, K).</p></div>
+    <div class="faq-item"><h4>Is this tool free?</h4><p>Yes, completely free for personal and professional use in the US, UK, Canada, and worldwide.</p></div>
+    <div class="faq-item"><h4>Why use imperial units?</h4><p>Miles, feet, pounds, and Fahrenheit are commonly used in the US, UK, and Canada.</p></div>
+  </div>
+
+  <div class="other-tools">
+    <h3>🛠️ Try Other Free Tools</h3>
+    <a href="/pdf-to-image/">PDF to Image</a>
+    <a href="/image-compressor/">Image Compressor</a>
+    <a href="/qr-generator/">QR Generator</a>
+    <a href="/age-calculator/">Age Calculator</a>
+  </div>
+
+  <footer class="footer">
+    <a href="/">Home</a> • <a href="/privacy/">Privacy Policy</a>
+    <p style="margin-top: 6px;">© 2026 Free Online Tools</p>
+  </footer>
+
+</div>
+
+<script>
+  // ===== UNIT CONVERTER LOGIC =====
+  const lengthFactors = { m: 1, km: 1000, cm: 0.01, mm: 0.001, mi: 1609.34, ft: 0.3048, in: 0.0254, yd: 0.9144 };
+  function convertLength() {
+    const val = parseFloat(document.getElementById('lengthInput').value) || 0;
+    const from = document.getElementById('lengthFrom').value;
+    const to = document.getElementById('lengthTo').value;
+    const meters = val * lengthFactors[from];
+    document.getElementById('lengthOutput').value = (meters / lengthFactors[to]).toFixed(6);
+  }
+
+  const weightFactors = { kg: 1, g: 0.001, mg: 0.000001, lb: 0.453592, oz: 0.0283495 };
+  function convertWeight() {
+    const val = parseFloat(document.getElementById('weightInput').value) || 0;
+    const from = document.getElementById('weightFrom').value;
+    const to = document.getElementById('weightTo').value;
+    const kg = val * weightFactors[from];
+    document.getElementById('weightOutput').value = (kg / weightFactors[to]).toFixed(6);
+  }
+
+  function convertTemp() {
+    const val = parseFloat(document.getElementById('tempInput').value) || 0;
+    const from = document.getElementById('tempFrom').value;
+    const to = document.getElementById('tempTo').value;
+    let celsius;
+    if (from === 'c') celsius = val;
+    else if (from === 'f') celsius = (val - 32) * 5/9;
+    else celsius = val - 273.15;
+    let result;
+    if (to === 'c') result = celsius;
+    else if (to === 'f') result = celsius * 9/5 + 32;
+    else result = celsius + 273.15;
+    document.getElementById('tempOutput').value = result.toFixed(2);
+  }
+
+  document.querySelectorAll('#lengthInput, #lengthFrom, #lengthTo').forEach(el => el.addEventListener('input', convertLength));
+  document.querySelectorAll('#weightInput, #weightFrom, #weightTo').forEach(el => el.addEventListener('input', convertWeight));
+  document.querySelectorAll('#tempInput, #tempFrom, #tempTo').forEach(el => el.addEventListener('input', convertTemp));
+  convertLength(); convertWeight(); convertTemp();
+</script>
+
+</body>
+</html>

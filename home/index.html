@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Online Tools for US, UK & Canada - PDF, Image, QR</title>
+  <meta name="description" content="Free online tools for students, professionals, and businesses in the US, UK, and Canada. Convert PDF to Image, Compress Images, Generate QR Codes, and more. 100% private, no signup.">
+  <link rel="canonical" href="https://ai-toolls.netlify.app/">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Free Online Tools for US, UK & Canada">
+  <meta property="og:description" content="Free and private online tools. No upload to server. Perfect for students and professionals.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ai-toolls.netlify.app/">
+  
+  <!-- Schema Markup: Website -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Free Online Tools",
+    "url": "https://ai-toolls.netlify.app/",
+    "description": "Free online tools for US, UK, and Canada. PDF, Image, QR, and conversion tools.",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://ai-toolls.netlify.app/search?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+
+  <!-- Monetag Ads -->
+  <script>
+    (function(s){s.dataset.zone='11274693',s.src='https://al5sm.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')));
+  </script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    /* ===== CSS Variables & Reset ===== */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --primary-light: #dbeafe;
+      --secondary: #7c3aed;
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text: #0f172a;
+      --text-light: #64748b;
+      --border: #e2e8f0;
+      --shadow: 0 4px 24px rgba(0,0,0,0.06);
+      --shadow-hover: 0 12px 48px rgba(37,99,235,0.12);
+      --radius: 20px;
+      --radius-sm: 12px;
+      --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    body {
+      font-family: 'Inter', -apple-system, system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px 16px;
+    }
+    .container {
+      max-width: 1200px;
+      width: 100%;
+    }
+
+    /* ===== HEADER ===== */
+    .header {
+      text-align: center;
+      padding: 40px 0 30px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 32px;
+    }
+    .header h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .header p {
+      color: var(--text-light);
+      font-size: 1.1rem;
+      margin-top: 6px;
+    }
+    .header .badge {
+      display: inline-block;
+      background: var(--primary-light);
+      color: var(--primary);
+      padding: 4px 16px;
+      border-radius: 30px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      margin-top: 8px;
+    }
+
+    /* ===== AD BANNER ===== */
+    .ad-banner {
+      background: #f1f5f9;
+      border: 1px dashed #cbd5e1;
+      border-radius: var(--radius-sm);
+      padding: 14px 20px;
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-light);
+      margin-bottom: 28px;
+      min-height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* ===== TOOLS GRID ===== */
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 24px;
+      margin-bottom: 40px;
+    }
+    .tool-card {
+      background: var(--card-bg);
+      padding: 28px 22px 24px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border: 1px solid #f1f5f9;
+      text-decoration: none;
+      color: var(--text);
+      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      position: relative;
+      overflow: hidden;
+    }
+    .tool-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--primary);
+    }
+    .tool-card .icon {
+      font-size: 2.4rem;
+      margin-bottom: 12px;
+      background: var(--primary-light);
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+    }
+    .tool-card h3 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .tool-card p {
+      font-size: 0.9rem;
+      color: var(--text-light);
+      line-height: 1.5;
+      margin-bottom: 8px;
+    }
+    .tool-card .tag {
+      font-size: 0.65rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      color: var(--primary);
+      background: var(--primary-light);
+      padding: 2px 12px;
+      border-radius: 30px;
+      margin-top: 4px;
+    }
+    .tool-card .arrow {
+      position: absolute;
+      right: 20px;
+      bottom: 20px;
+      color: var(--text-light);
+      opacity: 0.4;
+      transition: opacity var(--transition), transform var(--transition);
+    }
+    .tool-card:hover .arrow {
+      opacity: 1;
+      transform: translateX(4px);
+      color: var(--primary);
+    }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      margin-top: 20px;
+      padding: 24px 0 16px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-light);
+    }
+    .footer a {
+      color: var(--primary);
+      text-decoration: none;
+      margin: 0 8px;
+    }
+    .footer a:hover { text-decoration: underline; }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 640px) {
+      .header h1 { font-size: 1.8rem; }
+      .tools-grid { grid-template-columns: 1fr 1fr; gap: 14px; }
+      .tool-card { padding: 18px 14px; }
+      .tool-card .icon { width: 44px; height: 44px; font-size: 1.8rem; }
+      .tool-card h3 { font-size: 1rem; }
+      .tool-card p { font-size: 0.78rem; }
+    }
+    @media (max-width: 400px) {
+      .tools-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <h1>⚡ Free Online Tools</h1>
+    <p>For US, UK, Canada & Worldwide • 100% Private</p>
+    <span class="badge">🔥 7 Essential Tools • No Signup</span>
+  </header>
+
+  <!-- ===== AD BANNER ===== -->
+  <div class="ad-banner">
+    📢 Monetag Ads — Your ad will appear here
+  </div>
+
+  <!-- ===== TOOLS GRID ===== -->
+  <div class="tools-grid">
+
+    <!-- 1. PDF to Image -->
+    <a href="/pdf-to-image/" class="tool-card">
+      <div class="icon">📄</div>
+      <h3>PDF to Image Converter</h3>
+      <p>Extract images from PDF files. Convert pages to JPG or PNG.</p>
+      <span class="tag">Most Popular</span>
+      <span class="arrow">→</span>
+    </a>
+
+    <!-- 2. Image Compressor -->
+    <a href="/image-compressor/" class="tool-card">
+      <div class="icon">🖼️</div>
+      <h3>Image Compressor</h3>
+      <p>Optimize images for web & social media. Reduce size up to 80%.</p>
+      <span class="tag">Save Space</span>
+      <span class="arrow">→</span>
+    </a>
+
+    <!-- 3. QR Code Generator -->
+    <a href="/qr-generator/" class="tool-card">
+      <div class="icon">📱</div>
+      <h3>QR Code Generator</h3>
+      <p>Create custom QR codes for links, text, or contact details.</p>
+      <span class="tag">Easy Share</span>
+      <span class="arrow">→</span>
+    </a>
+
+    <!-- 4. Unit Converter -->
+    <a href="/unit-converter/" class="tool-card">
+      <div class="icon">📏</div>
+      <h3>Unit Converter</h3>
+      <p>Convert length (miles, feet), weight (pounds, oz), temperature (°F/°C).</p>
+      <span class="tag">All in One</span>
+      <span class="arrow">→</span>
+    </a>
+
+    <!-- 5. Age Calculator -->
+    <a href="/age-calculator/" class="tool-card">
+      <div class="icon">🎂</div>
+      <h3>Age Calculator</h3>
+      <p>Calculate exact age in years, months, days. US/UK date format support.</p>
+      <span class="tag">Fun & Useful</span>
+      <span class="arrow">→</span>
+    </a>
+
+    <!-- 6. Text to Speech -->
+    <a href="/text-to-speech/" class="tool-card">
+      <div class="icon">🗣️</div>
+      <h3>Text to Speech</h3>
+      <p>Convert text to natural audio. Perfect for learning and accessibility.</p>
+      <span class="tag">Accessibility</span>
+      <span class="arrow">→</span>
+    </a>
+
+    <!-- 7. QR Code Scanner -->
+    <a href="/qr-scanner/" class="tool-card">
+      <div class="icon">🔍</div>
+      <h3>QR Code Scanner</h3>
+      <p>Upload an image to read QR codes instantly. Business & personal use.</p>
+      <span class="tag">Scan & Go</span>
+      <span class="arrow">→</span>
+    </a>
+
+  </div>
+
+  <!-- ===== BOTTOM AD ===== -->
+  <div class="ad-banner">
+    📢 Monetag Ads — Bottom Banner
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>
+      <a href="/">Home</a> •
+      <a href="/privacy/">Privacy Policy</a> •
+      <a href="/contact/">Contact</a>
+    </p>
+    <p style="margin-top: 8px;">© 2026 Free Online Tools — All rights reserved.</p>
+  </footer>
+
+</div>
+
+</body>
+</html>

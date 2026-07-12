@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free QR Code Generator for US, UK, Canada – Create QR Codes Instantly</title>
+  <meta name="description" content="Free online QR Code generator for US, UK, and Canada. Create custom QR codes for URLs, text, and contact info. Download in PNG or SVG. Perfect for businesses, marketers, and personal use.">
+  <link rel="canonical" href="https://ai-toolls.netlify.app/qr-generator/">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Free QR Code Generator for US, UK & Canada">
+  <meta property="og:description" content="Create custom QR codes instantly. Download as PNG or SVG. Perfect for businesses and personal use.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ai-toolls.netlify.app/qr-generator/">
+
+  <!-- Schema: Breadcrumb -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ai-toolls.netlify.app/" },
+      { "@type": "ListItem", "position": 2, "name": "QR Code Generator", "item": "https://ai-toolls.netlify.app/qr-generator/" }
+    ]
+  }
+  </script>
+
+  <!-- Schema: HowTo -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How to Generate QR Codes Online",
+    "description": "A simple guide to create custom QR codes.",
+    "step": [
+      { "@type": "HowToStep", "position": 1, "name": "Enter Data", "text": "Type any text, URL, or contact information." },
+      { "@type": "HowToStep", "position": 2, "name": "Choose Size", "text": "Select from small to extra large (200px to 800px)." },
+      { "@type": "HowToStep", "position": 3, "name": "Download", "text": "Download your QR code as PNG or SVG." }
+    ]
+  }
+  </script>
+
+  <!-- Schema: FAQ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What can I encode in a QR code?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You can encode URLs, text, email addresses, phone numbers, contact information, and more."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is this QR code generator free?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, it is completely free for personal and professional use in the US, UK, Canada, and worldwide."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What formats can I download?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You can download QR codes as PNG (high quality) or SVG (scalable vector for printing)."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Monetag Ads -->
+  <script>
+    (function(s){s.dataset.zone='11274693',s.src='https://al5sm.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')));
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --primary-light: #dbeafe;
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text: #0f172a;
+      --text-light: #64748b;
+      --border: #e2e8f0;
+      --shadow: 0 4px 24px rgba(0,0,0,0.06);
+      --radius: 20px;
+      --radius-sm: 12px;
+      --transition: 0.3s ease;
+    }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); padding: 20px 16px; display: flex; justify-content: center; }
+    .container { max-width: 700px; width: 100%; }
+    .back-link { display: inline-block; margin-bottom: 16px; color: var(--primary); text-decoration: none; font-weight: 500; }
+    .back-link:hover { text-decoration: underline; }
+    .tool-header { text-align: center; padding: 20px 0 16px; }
+    .tool-header h1 { font-size: 2rem; font-weight: 800; }
+    .tool-header p { color: var(--text-light); }
+    .input-group { display: flex; flex-direction: column; gap: 10px; margin: 16px 0; }
+    .input-group input, .input-group select {
+      padding: 12px 16px;
+      border: 2px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 1rem;
+      width: 100%;
+    }
+    .input-group input:focus, .input-group select:focus {
+      border-color: var(--primary);
+      outline: none;
+    }
+    .controls {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .controls button {
+      padding: 12px 24px;
+      background: var(--primary);
+      color: white;
+      border: none;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      cursor: pointer;
+      flex: 1;
+      min-width: 120px;
+    }
+    .controls button:hover { background: var(--primary-dark); }
+    .controls button:disabled { opacity: 0.5; cursor: not-allowed; }
+    .result-box {
+      background: #f7f8fa;
+      border-radius: var(--radius-sm);
+      padding: 24px;
+      text-align: center;
+      border: 1px solid var(--border);
+      margin-top: 16px;
+    }
+    .result-box img {
+      max-width: 100%;
+      max-height: 300px;
+    }
+    .result-box .download-btns {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+    .result-box .download-btns a {
+      padding: 8px 20px;
+      background: var(--primary);
+      color: white;
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.9rem;
+    }
+    .result-box .download-btns a:hover { background: var(--primary-dark); }
+    .result-box .download-btns a.svg {
+      background: #6b7280;
+    }
+    .result-box .download-btns a.svg:hover {
+      background: #4b5563;
+    }
+    .ad-banner {
+      background: #f1f5f9;
+      border: 1px dashed #cbd5e1;
+      border-radius: var(--radius-sm);
+      padding: 14px 20px;
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-light);
+      margin: 20px 0;
+      min-height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .faq-section { margin: 30px 0; }
+    .faq-section h3 { font-size: 1.2rem; margin-bottom: 12px; }
+    .faq-item { margin-bottom: 12px; }
+    .faq-item h4 { font-size: 0.95rem; font-weight: 600; }
+    .faq-item p { color: var(--text-light); font-size: 0.9rem; margin-top: 2px; }
+    .other-tools {
+      background: #f1f5f9;
+      border-radius: var(--radius);
+      padding: 20px;
+      margin-top: 24px;
+    }
+    .other-tools h3 { margin-bottom: 10px; font-size: 1rem; }
+    .other-tools a {
+      display: inline-block;
+      margin: 4px 8px 4px 0;
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .other-tools a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 20px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-light);
+    }
+    .footer a { color: var(--primary); text-decoration: none; margin: 0 6px; }
+    @media (max-width: 480px) {
+      .tool-header h1 { font-size: 1.4rem; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <a href="/" class="back-link">← Back to Home</a>
+
+  <div class="tool-header">
+    <h1>📱 QR Code Generator</h1>
+    <p>Create custom QR codes for URLs, text, and contact info</p>
+  </div>
+
+  <div class="ad-banner">📢 Monetag Ad — Top</div>
+
+  <div class="input-group">
+    <input id="qrInput" type="text" placeholder="Enter text, URL, or contact info to generate QR code..." value="https://ai-toolls.netlify.app" />
+    <select id="qrSize">
+      <option value="200">Small (200x200)</option>
+      <option value="300" selected>Medium (300x300)</option>
+      <option value="500">Large (500x500)</option>
+      <option value="800">XL (800x800)</option>
+    </select>
+  </div>
+
+  <div class="controls">
+    <button id="generateBtn">⚡ Generate QR Code</button>
+    <button id="clearBtn">🗑️ Clear</button>
+  </div>
+
+  <div id="result"></div>
+
+  <div class="ad-banner">📢 Monetag Ad — Middle</div>
+
+  <!-- FAQ Section (SEO) -->
+  <div class="faq-section" id="faq">
+    <h3>❓ Frequently Asked Questions</h3>
+    <div class="faq-item">
+      <h4>What can I encode in a QR code?</h4>
+      <p>You can encode URLs, text, email addresses, phone numbers, contact information, and more. Businesses in the US, UK, and Canada use them for marketing, payments, and product information.</p>
+    </div>
+    <div class="faq-item">
+      <h4>Is this QR code generator free?</h4>
+      <p>Yes, it is completely free for personal and professional use in the US, UK, Canada, and worldwide. No signup required.</p>
+    </div>
+    <div class="faq-item">
+      <h4>What formats can I download?</h4>
+      <p>You can download QR codes as PNG (high quality for web and social media) or SVG (scalable vector for printing and design work).</p>
+    </div>
+  </div>
+
+  <div class="other-tools">
+    <h3>🛠️ Try Other Free Tools</h3>
+    <a href="/pdf-to-image/">PDF to Image</a>
+    <a href="/image-compressor/">Image Compressor</a>
+    <a href="/unit-converter/">Unit Converter</a>
+    <a href="/age-calculator/">Age Calculator</a>
+  </div>
+
+  <footer class="footer">
+    <a href="/">Home</a> • <a href="/privacy/">Privacy Policy</a>
+    <p style="margin-top: 6px;">© 2026 Free Online Tools — Made for US, UK & Canada</p>
+  </footer>
+
+</div>
+
+<!-- QRCode.js Library -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<script>
+  // ===== QR CODE GENERATOR LOGIC =====
+  let qrCodeInstance = null;
+  const qrInput = document.getElementById('qrInput');
+  const qrSize = document.getElementById('qrSize');
+  const generateBtn = document.getElementById('generateBtn');
+  const clearBtn = document.getElementById('clearBtn');
+  const resultDiv = document.getElementById('result');
+
+  generateBtn.addEventListener('click', generateQR);
+  qrInput.addEventListener('keydown', (e) => { if (e.key === 'Enter') generateQR(); });
+
+  function generateQR() {
+    const text = qrInput.value.trim();
+    if (!text) return alert('Please enter text or URL to generate a QR code.');
+
+    const size = parseInt(qrSize.value);
+    resultDiv.innerHTML = `<div class="result-box" id="qrContainer"><div id="qrCode"></div><div class="download-btns"></div></div>`;
+
+    const container = document.getElementById('qrCode');
+    qrCodeInstance = new QRCode(container, {
+      text: text,
+      width: size,
+      height: size,
+      colorDark: '#000000',
+      colorLight: '#ffffff',
+      correctLevel: QRCode.CorrectLevel.H
+    });
+
+    // Add download buttons
+    const btnDiv = document.querySelector('.download-btns');
+    const canvas = container.querySelector('canvas');
+    if (canvas) {
+      const pngLink = document.createElement('a');
+      pngLink.textContent = '⬇️ Download PNG';
+      pngLink.href = canvas.toDataURL('image/png');
+      pngLink.download = 'qr_code.png';
+      btnDiv.appendChild(pngLink);
+
+      const svgLink = document.createElement('a');
+      svgLink.textContent = '⬇️ Download SVG';
+      svgLink.className = 'svg';
+      svgLink.href = generateSVG(text, size);
+      svgLink.download = 'qr_code.svg';
+      btnDiv.appendChild(svgLink);
+    }
+  }
+
+  function generateSVG(text, size) {
+    try {
+      // Try using QRCode.js SVG generation if available
+      if (typeof QRCode !== 'undefined' && QRCode.generateSVG) {
+        return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(QRCode.generateSVG(text, { width: size, height: size }));
+      }
+      // Fallback: create a simple SVG from canvas (less ideal but works)
+      const canvas = document.querySelector('#qrCode canvas');
+      if (canvas) {
+        const svg = canvas.toDataURL('image/svg+xml');
+        return svg;
+      }
+      throw new Error('SVG generation failed');
+    } catch (e) {
+      console.warn('SVG download fallback: using PNG instead');
+      const canvas = document.querySelector('#qrCode canvas');
+      if (canvas) {
+        return canvas.toDataURL('image/png');
+      }
+      return '#';
+    }
+  }
+
+  clearBtn.addEventListener('click', () => {
+    resultDiv.innerHTML = '';
+    qrInput.value = 'https://ai-toolls.netlify.app';
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Image Compressor for US, UK, Canada - Reduce JPG/PNG Size</title>
+  <meta name="description" content="Free online image compressor for US, UK, and Canada. Reduce JPG/PNG size by up to 80% without quality loss. Perfect for web, social media, and email. Fast, private, no uploads.">
+  <link rel="canonical" href="https://ai-toolls.netlify.app/image-compressor/">
+
+  <!-- Schema: Breadcrumb -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ai-toolls.netlify.app/" },
+      { "@type": "ListItem", "position": 2, "name": "Image Compressor", "item": "https://ai-toolls.netlify.app/image-compressor/" }
+    ]
+  }
+  </script>
+
+  <!-- Schema: HowTo -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How to Compress Images Online",
+    "description": "A simple guide to reduce image file sizes.",
+    "step": [
+      { "@type": "HowToStep", "position": 1, "name": "Upload Image", "text": "Click or drag your JPG or PNG file (max 10MB)." },
+      { "@type": "HowToStep", "position": 2, "name": "Choose Quality", "text": "Select 50% (smaller) to 90% (quality) compression." },
+      { "@type": "HowToStep", "position": 3, "name": "Download", "text": "Download your optimized image instantly." }
+    ]
+  }
+  </script>
+
+  <!-- Monetag Ads -->
+  <script>
+    (function(s){s.dataset.zone='11274693',s.src='https://al5sm.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')));
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --primary-light: #dbeafe;
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text: #0f172a;
+      --text-light: #64748b;
+      --border: #e2e8f0;
+      --shadow: 0 4px 24px rgba(0,0,0,0.06);
+      --radius: 20px;
+      --radius-sm: 12px;
+      --transition: 0.3s ease;
+    }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); padding: 20px 16px; display: flex; justify-content: center; }
+    .container { max-width: 700px; width: 100%; }
+    .back-link { display: inline-block; margin-bottom: 16px; color: var(--primary); text-decoration: none; font-weight: 500; }
+    .back-link:hover { text-decoration: underline; }
+    .tool-header { text-align: center; padding: 20px 0 16px; }
+    .tool-header h1 { font-size: 2rem; font-weight: 800; }
+    .tool-header p { color: var(--text-light); }
+    .upload-area {
+      border: 2px dashed var(--border);
+      border-radius: var(--radius);
+      padding: 40px 20px;
+      text-align: center;
+      cursor: pointer;
+      transition: var(--transition);
+      background: #fafafa;
+    }
+    .upload-area:hover { border-color: var(--primary); background: var(--primary-light); }
+    .upload-area .icon { font-size: 48px; margin-bottom: 10px; }
+    .upload-area p { color: var(--text-light); }
+    .upload-area .small { font-size: 0.8rem; color: #aaa; }
+    .upload-area input { display: none; }
+    .controls {
+      display: flex;
+      gap: 10px;
+      margin: 16px 0;
+      flex-wrap: wrap;
+    }
+    .controls select, .controls button {
+      padding: 10px 16px;
+      border-radius: var(--radius-sm);
+      border: 2px solid var(--border);
+      font-size: 0.95rem;
+      background: white;
+      cursor: pointer;
+      flex: 1;
+      min-width: 120px;
+    }
+    .controls button {
+      background: var(--primary);
+      color: white;
+      border: none;
+      font-weight: 600;
+    }
+    .controls button:hover { background: var(--primary-dark); }
+    .controls button:disabled { opacity: 0.5; cursor: not-allowed; }
+    #status {
+      font-size: 0.9rem;
+      color: var(--text-light);
+      text-align: center;
+      margin-top: 8px;
+    }
+    #result { margin-top: 16px; }
+    .result-box {
+      background: #f7f8fa;
+      border-radius: var(--radius-sm);
+      padding: 16px;
+      text-align: center;
+      border: 1px solid var(--border);
+    }
+    .result-box img {
+      max-width: 100%;
+      border-radius: 8px;
+      max-height: 300px;
+    }
+    .result-box .info {
+      margin-top: 10px;
+      font-size: 0.9rem;
+    }
+    .result-box .info span {
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .result-box .download-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 24px;
+      background: var(--primary);
+      color: white;
+      border: none;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .result-box .download-btn:hover { background: var(--primary-dark); }
+    .ad-banner {
+      background: #f1f5f9;
+      border: 1px dashed #cbd5e1;
+      border-radius: var(--radius-sm);
+      padding: 14px 20px;
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-light);
+      margin: 20px 0;
+      min-height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .faq-section { margin: 30px 0; }
+    .faq-section h3 { font-size: 1.2rem; margin-bottom: 12px; }
+    .faq-item { margin-bottom: 12px; }
+    .faq-item h4 { font-size: 0.95rem; font-weight: 600; }
+    .faq-item p { color: var(--text-light); font-size: 0.9rem; margin-top: 2px; }
+    .other-tools {
+      background: #f1f5f9;
+      border-radius: var(--radius);
+      padding: 20px;
+      margin-top: 24px;
+    }
+    .other-tools h3 { margin-bottom: 10px; font-size: 1rem; }
+    .other-tools a {
+      display: inline-block;
+      margin: 4px 8px 4px 0;
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .other-tools a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 20px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-light);
+    }
+    .footer a { color: var(--primary); text-decoration: none; margin: 0 6px; }
+    .hidden { display: none !important; }
+    @media (max-width: 480px) {
+      .tool-header h1 { font-size: 1.4rem; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <a href="/" class="back-link">← Back to Home</a>
+
+  <div class="tool-header">
+    <h1>🖼️ Image Compressor</h1>
+    <p>Reduce image size by 50-80% without losing quality</p>
+  </div>
+
+  <div class="ad-banner">📢 Monetag Ad — Top</div>
+
+  <div class="upload-area" id="uploadArea">
+    <div class="icon">📁</div>
+    <p><b>Click or drag & drop</b> your image here</p>
+    <p class="small">Supports JPG, PNG • Max 10MB</p>
+    <input type="file" id="fileInput" accept="image/*" />
+  </div>
+
+  <div class="controls">
+    <select id="qualitySelect">
+      <option value="0.5">50% (Smaller)</option>
+      <option value="0.7" selected>70% (Balanced)</option>
+      <option value="0.9">90% (Quality)</option>
+    </select>
+    <button id="compressBtn" disabled>⚡ Compress</button>
+  </div>
+
+  <div id="status">📎 No image selected</div>
+
+  <div class="ad-banner">📢 Monetag Ad — Middle</div>
+
+  <div id="result"></div>
+
+  <!-- FAQ -->
+  <div class="faq-section">
+    <h3>❓ Frequently Asked Questions</h3>
+    <div class="faq-item"><h4>Is my image uploaded to a server?</h4><p>No. All processing is done in your browser. Your image never leaves your device.</p></div>
+    <div class="faq-item"><h4>What formats are supported?</h4><p>JPG and PNG images are supported.</p></div>
+    <div class="faq-item"><h4>How much can I compress?</h4><p>Up to 80% size reduction with minimal quality loss. Perfect for web and social media.</p></div>
+  </div>
+
+  <div class="other-tools">
+    <h3>🛠️ Try Other Free Tools</h3>
+    <a href="/pdf-to-image/">PDF to Image</a>
+    <a href="/qr-generator/">QR Generator</a>
+    <a href="/unit-converter/">Unit Converter</a>
+    <a href="/age-calculator/">Age Calculator</a>
+  </div>
+
+  <footer class="footer">
+    <a href="/">Home</a> • <a href="/privacy/">Privacy Policy</a>
+    <p style="margin-top: 6px;">© 2026 Free Online Tools</p>
+  </footer>
+
+</div>
+
+<script>
+  // ===== IMAGE COMPRESSOR LOGIC =====
+  let imageFile = null;
+
+  const uploadArea = document.getElementById('uploadArea');
+  const fileInput = document.getElementById('fileInput');
+  const qualitySelect = document.getElementById('qualitySelect');
+  const compressBtn = document.getElementById('compressBtn');
+  const statusDiv = document.getElementById('status');
+  const resultDiv = document.getElementById('result');
+
+  // File upload handlers
+  uploadArea.addEventListener('click', () => fileInput.click());
+  uploadArea.addEventListener('dragover', (e) => { e.preventDefault(); uploadArea.classList.add('dragover'); });
+  uploadArea.addEventListener('dragleave', () => uploadArea.classList.remove('dragover'));
+  uploadArea.addEventListener('drop', (e) => {
+    e.preventDefault();
+    uploadArea.classList.remove('dragover');
+    if (e.dataTransfer.files.length > 0 && e.dataTransfer.files[0].type.startsWith('image/')) {
+      handleImage(e.dataTransfer.files[0]);
+    } else alert('Please drop a valid image file.');
+  });
+  fileInput.addEventListener('change', (e) => { if (e.target.files.length > 0) handleImage(e.target.files[0]); });
+
+  function handleImage(file) {
+    if (file.size > 10 * 1024 * 1024) return alert('File too large. Max: 10MB');
+    imageFile = file;
+    compressBtn.disabled = false;
+    statusDiv.textContent = `📎 ${file.name} (${(file.size/1024/1024).toFixed(2)} MB) — Click Compress`;
+    uploadArea.querySelector('p').innerHTML = `<b>✅ ${file.name}</b>`;
+    uploadArea.querySelector('.small').textContent = 'Click again to change file • Max: 10MB';
+    resultDiv.innerHTML = '';
+  }
+
+  compressBtn.addEventListener('click', () => {
+    if (!imageFile) return;
+    const quality = parseFloat(qualitySelect.value);
+    const reader = new FileReader();
+    reader.onload = (e) => {
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement('canvas');
+        canvas.width = img.width;
+        canvas.height = img.height;
+        const ctx = canvas.getContext('2d');
+        ctx.drawImage(img, 0, 0);
+        const format = imageFile.type === 'image/png' ? 'image/png' : 'image/jpeg';
+        const compressed = canvas.toDataURL(format, quality);
+        const originalSize = imageFile.size;
+        const compressedSize = Math.round((compressed.length * 3) / 4);
+        const savings = Math.round((1 - compressedSize / originalSize) * 100);
+
+        resultDiv.innerHTML = `
+          <div class="result-box">
+            <img src="${compressed}" alt="Compressed image" />
+            <div class="info">
+              <p>📉 Original: ${(originalSize/1024).toFixed(1)} KB → Compressed: ${(compressedSize/1024).toFixed(1)} KB</p>
+              <p>💾 <span>${savings}%</span> size reduced!</p>
+              <a href="${compressed}" download="compressed_${imageFile.name}" class="download-btn">⬇️ Download Compressed</a>
+            </div>
+          </div>
+        `;
+        statusDiv.textContent = '✅ Compression complete!';
+      };
+      img.src = e.target.result;
+    };
+    reader.readAsDataURL(imageFile);
+    statusDiv.textContent = '⏳ Compressing...';
+    compressBtn.disabled = true;
+    setTimeout(() => compressBtn.disabled = false, 500);
+  });
+</script>
+
+</body>
+</html>

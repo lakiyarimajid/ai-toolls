@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Age Calculator for US, UK, Canada – Calculate Exact Age</title>
+  <meta name="description" content="Free age calculator for US, UK, and Canada. Calculate exact age in years, months, and days. Perfect for students, healthcare, and personal use.">
+  <link rel="canonical" href="https://ai-toolls.netlify.app/age-calculator/">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ai-toolls.netlify.app/" },
+      { "@type": "ListItem", "position": 2, "name": "Age Calculator", "item": "https://ai-toolls.netlify.app/age-calculator/" }
+    ]
+  }
+  </script>
+
+  <script>
+    (function(s){s.dataset.zone='11274693',s.src='https://al5sm.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')));
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    /* ===== SAME STYLES AS BEFORE ===== */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root { --primary: #2563eb; --primary-dark: #1d4ed8; --primary-light: #dbeafe; --bg: #f8fafc; --card-bg: #ffffff; --text: #0f172a; --text-light: #64748b; --border: #e2e8f0; --radius: 20px; --radius-sm: 12px; --transition: 0.3s ease; }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); padding: 20px 16px; display: flex; justify-content: center; }
+    .container { max-width: 700px; width: 100%; }
+    .back-link { display: inline-block; margin-bottom: 16px; color: var(--primary); text-decoration: none; font-weight: 500; }
+    .back-link:hover { text-decoration: underline; }
+    .tool-header { text-align: center; padding: 20px 0 16px; }
+    .tool-header h1 { font-size: 2rem; font-weight: 800; }
+    .tool-header p { color: var(--text-light); }
+    .input-group { display: flex; gap: 10px; flex-wrap: wrap; margin: 16px 0; align-items: center; }
+    .input-group label { font-weight: 600; }
+    .input-group input { padding: 12px 16px; border: 2px solid var(--border); border-radius: var(--radius-sm); font-size: 1rem; flex: 1; min-width: 150px; }
+    .input-group input:focus { border-color: var(--primary); outline: none; }
+    .controls { display: flex; gap: 10px; flex-wrap: wrap; }
+    .controls button { padding: 12px 24px; background: var(--primary); color: white; border: none; border-radius: var(--radius-sm); font-weight: 600; cursor: pointer; flex: 1; min-width: 120px; }
+    .controls button:hover { background: var(--primary-dark); }
+    .result-box { background: #f7f8fa; border-radius: var(--radius-sm); padding: 24px; text-align: center; border: 1px solid var(--border); margin-top: 16px; }
+    .result-box .age-number { font-size: 3.5rem; font-weight: 800; color: var(--primary); }
+    .result-box .age-label { font-size: 1.1rem; color: var(--text-light); }
+    .result-box .age-detail { display: flex; justify-content: center; gap: 20px; margin-top: 12px; flex-wrap: wrap; }
+    .result-box .age-detail span { background: white; padding: 8px 20px; border-radius: var(--radius-sm); font-weight: 600; border: 1px solid var(--border); }
+    .ad-banner { background: #f1f5f9; border: 1px dashed #cbd5e1; border-radius: var(--radius-sm); padding: 14px 20px; text-align: center; font-size: 0.8rem; color: var(--text-light); margin: 20px 0; min-height: 50px; display: flex; align-items: center; justify-content: center; }
+    .faq-section { margin: 30px 0; }
+    .faq-section h3 { font-size: 1.2rem; margin-bottom: 12px; }
+    .faq-item { margin-bottom: 12px; }
+    .faq-item h4 { font-size: 0.95rem; font-weight: 600; }
+    .faq-item p { color: var(--text-light); font-size: 0.9rem; margin-top: 2px; }
+    .other-tools { background: #f1f5f9; border-radius: var(--radius); padding: 20px; margin-top: 24px; }
+    .other-tools h3 { margin-bottom: 10px; font-size: 1rem; }
+    .other-tools a { display: inline-block; margin: 4px 8px 4px 0; color: var(--primary); text-decoration: none; font-weight: 500; }
+    .other-tools a:hover { text-decoration: underline; }
+    .footer { margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--border); text-align: center; font-size: 0.8rem; color: var(--text-light); }
+    .footer a { color: var(--primary); text-decoration: none; margin: 0 6px; }
+    @media (max-width: 480px) { .tool-header h1 { font-size: 1.4rem; } .result-box .age-number { font-size: 2.5rem; } }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <a href="/" class="back-link">← Back to Home</a>
+
+  <div class="tool-header">
+    <h1>🎂 Age Calculator</h1>
+    <p>Calculate exact age in years, months, and days (US/UK date format)</p>
+  </div>
+
+  <div class="ad-banner">📢 Monetag Ad — Top</div>
+
+  <div class="input-group">
+    <label for="dobInput">Date of Birth:</label>
+    <input id="dobInput" type="date" />
+  </div>
+
+  <div class="controls">
+    <button id="calculateBtn">📊 Calculate Age</button>
+    <button id="clearAgeBtn">🗑️ Clear</button>
+  </div>
+
+  <div id="ageResult"></div>
+
+  <div class="ad-banner">📢 Monetag Ad — Middle</div>
+
+  <!-- FAQ -->
+  <div class="faq-section">
+    <h3>❓ Frequently Asked Questions</h3>
+    <div class="faq-item"><h4>How accurate is this calculator?</h4><p>It calculates exact age down to the day, considering leap years. Uses US/UK date format (MM/DD/YYYY).</p></div>
+    <div class="faq-item"><h4>Is this tool free?</h4><p>Yes, completely free for personal and professional use.</p></div>
+  </div>
+
+  <div class="other-tools">
+    <h3>🛠️ Try Other Free Tools</h3>
+    <a href="/pdf-to-image/">PDF to Image</a>
+    <a href="/image-compressor/">Image Compressor</a>
+    <a href="/qr-generator/">QR Generator</a>
+    <a href="/unit-converter/">Unit Converter</a>
+  </div>
+
+  <footer class="footer">
+    <a href="/">Home</a> • <a href="/privacy/">Privacy Policy</a>
+    <p style="margin-top: 6px;">© 2026 Free Online Tools</p>
+  </footer>
+
+</div>
+
+<script>
+  // ===== AGE CALCULATOR LOGIC =====
+  const dobInput = document.getElementById('dobInput');
+  const calculateBtn = document.getElementById('calculateBtn');
+  const clearAgeBtn = document.getElementById('clearAgeBtn');
+  const ageResult = document.getElementById('ageResult');
+
+  const defaultDate = new Date();
+  defaultDate.setFullYear(defaultDate.getFullYear() - 18);
+  dobInput.value = defaultDate.toISOString().split('T')[0];
+
+  calculateBtn.addEventListener('click', calculateAge);
+  dobInput.addEventListener('keydown', (e) => { if (e.key === 'Enter') calculateAge(); });
+
+  function calculateAge() {
+    const dob = new Date(dobInput.value);
+    if (!dobInput.value || isNaN(dob.getTime())) {
+      return alert('Please select a valid date of birth.');
+    }
+
+    const now = new Date();
+    let years = now.getFullYear() - dob.getFullYear();
+    let months = now.getMonth() - dob.getMonth();
+    let days = now.getDate() - dob.getDate();
+
+    if (days < 0) {
+      months--;
+      const prevMonth = new Date(now.getFullYear(), now.getMonth(), 0);
+      days += prevMonth.getDate();
+    }
+    if (months < 0) {
+      years--;
+      months += 12;
+    }
+
+    const totalDays = Math.floor((now - dob) / (1000 * 60 * 60 * 24));
+
+    ageResult.innerHTML = `
+      <div class="result-box">
+        <div>
+          <span class="age-number">${years}</span>
+          <span class="age-label">Years</span>
+        </div>
+        <div class="age-detail">
+          <span>📆 ${months} Months</span>
+          <span>📅 ${days} Days</span>
+          <span>⏳ ${totalDays.toLocaleString()} Days Total</span>
+        </div>
+      </div>
+    `;
+  }
+
+  clearAgeBtn.addEventListener('click', () => {
+    ageResult.innerHTML = '';
+    dobInput.value = '';
+  });
+
+  calculateAge();
+</script>
+
+</body>
+</html>
